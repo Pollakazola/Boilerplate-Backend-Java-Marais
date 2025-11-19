@@ -1,0 +1,37 @@
+Backend Folder Structure (Final Layout)
+src/main/java/com/yourcompany/motorcycle/
+│
+├── model/                 ← All database entity classes
+│     ├── Customer.java
+│     ├── Tour.java
+│     ├── TourSession.java
+│     ├── Booking.java
+│     ├── Quote.java
+│     └── CustomerTour.java
+│
+├── repository/            ← Data access: JPA repositories
+│     ├── CustomerRepository.java
+│     ├── TourRepository.java
+│     ├── TourSessionRepository.java
+│     ├── BookingRepository.java
+│     ├── QuoteRepository.java
+│     └── CustomerTourRepository.java
+│
+├── service/               ← Business logic layer
+│     ├── CustomerService.java
+│     ├── TourService.java
+│     ├── TourSessionService.java
+│     ├── BookingService.java
+│     └── QuoteService.java
+│
+├── controller/            ← REST API endpoints for React
+│     ├── CustomerController.java
+│     ├── TourController.java
+│     ├── TourSessionController.java
+│     ├── BookingController.java
+│     └── QuoteController.java
+│
+└── dto/ (optional)        ← Request/response objects for clean API
+      ├── BookingRequest.java
+      ├── QuoteRequest.java
+      └── CustomerInterestRequest.java
